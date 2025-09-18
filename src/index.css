@@ -1,0 +1,39 @@
+/* App.css */
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #333;
+}
+
+.package-card {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.package-card p {
+  margin: 5px 0;
+}
+
+.updates-list {
+  list-style: none;
+  padding: 0;
+}
+
+.update-item {
+  background-color: #e0f7fa;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  color: #006064;
+  font-weight: bold;
+}
